@@ -33,7 +33,11 @@ Not implemented yet
 ## Electric Armor
 ### Netherite-Copper Chestplate
 
+## Gamerules
+### magneticVelocity
+Number. Defines the multiplier for the velocity of magnetic traveling, default 1.0
 
+## Advancements
 
 # Developer side wiki 
 In this wiki you will find simple guides to make your own mods compatible with Copper Overhaul.
