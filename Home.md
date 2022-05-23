@@ -17,6 +17,8 @@ Not implemented yet
 
 
 ## Items/Tools
+### Copper Nugget
+Not implemented yet
 ### Copper Wrench
 Implemented
 ### Oxidizer
