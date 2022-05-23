@@ -3,6 +3,35 @@
 # User side wiki
 **Welcome to the Copper Overhaul official Wiki!**
 In this wiki you will find everything you need to know to use this mod.
+## Blocks
+### Coppered Lodestone
+Implemented
+### Copper Observer
+Not implemented yet
+### Copper Button
+Implemented
+### Copper Pressure Plate
+Not implemented yet
+### Copper Door
+Not implemented yet
+
+
+## Items/Tools
+### Copper Wrench
+Implemented
+### Oxidizer
+Not implemented yet
+
+## Magnetism Mechanics
+### How magnetization works
+### Magnetized (Status)
+### Magnetic Body (Status)
+### Using the Coppered Lodestone
+
+## Electric Armor
+### Netherite-Copper Chestplate
+
+
 
 # Developer side wiki 
 In this wiki you will find simple guides to make your own mods compatible with Copper Overhaul.
