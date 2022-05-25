@@ -15,16 +15,8 @@ If you want to make conduits from a block from your mod (or any other), it is as
 3- Define a number NBT tag named "maxEnergy" which will define the max energy stored in the armor (in kW)
 4- (Optional) Add Copper Overhaul as a dependency in your mods.toml
 ## Making the energy visible in item lore
-The energy values are handled via NBT tags. You can copy-paste this into your UpgradedArmorItem.java file inside the chestplate class.
-`
-		@Override
-		public void appendHoverText(ItemStack itemstack, Level world, List<Component> list, TooltipFlag flag) {
-			super.appendHoverText(itemstack, world, list, flag);
-			list.add(new TextComponent("\u00A76Copper Core")); // Optional, shows "Copper Core" in orange at the first line, indicating the upgrade.
-			double currentEnergy = ((itemstack).getOrCreateTag().getDouble("currentEnergy")); // Value of the currentEnergy NBT tag
-			double maxEnergy = ((itemstack).getOrCreateTag().getDouble("maxEnergy")); // Value of the maxEnergy NBT tag
-			list.add(new TextComponent((("\u00A77Current power: ") + "\u00A7a" + ((currentEnergy)) + "" + ("/\u00A7a") + ((maxEnergy)) + (" kW"))));
-                        // If your armor has more lore lines, you can add them after this. The line below is a blank line, to space up your item lore with the energy values.
-                        // list.add(new TextComponent(" "));
-		}
-`
+The energy values are handled via NBT tags. You can add them into your UpgradedArmorItem.java file inside the chestplate class.
+
+<img width="569" alt="Screenshot_1" src="https://user-images.githubusercontent.com/98945196/170253485-95805aa4-592f-4e7e-89e6-2c042c5df393.png">
+
+
