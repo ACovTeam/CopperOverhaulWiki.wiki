@@ -27,6 +27,6 @@ If you want to make conduits from a block from your mod (or any other), it is as
 ## Making the energy visible in item lore
 The energy values are handled via NBT tags. You can add them into your UpgradedArmorItem.java file inside the chestplate class.
 
-<img width="1069" alt="Screenshot_1" src="https://user-images.githubusercontent.com/98945196/170253485-95805aa4-592f-4e7e-89e6-2c042c5df393.png">
+<img width="1069" alt="Java Code" src="https://user-images.githubusercontent.com/98945196/170253485-95805aa4-592f-4e7e-89e6-2c042c5df393.png">
 
 
