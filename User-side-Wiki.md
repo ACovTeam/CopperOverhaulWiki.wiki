@@ -35,6 +35,10 @@ Not implemented yet
 ## Gamerules
 ### magneticVelocity
 Number. Defines the multiplier for the velocity of magnetic traveling, default 1.0
+## defaultNetheriteMaxEnergy
+Number. Defines the maximum energy that a Netherite-Copper armor piece can hold* , default 500.0
+
+* This is applied the first time the armor is equipped, if you change the gamerule the maximum will stay the same for old pieces, but will change for the new ones.
 
 ## Advancements
 
