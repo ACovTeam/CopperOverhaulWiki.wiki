@@ -19,8 +19,11 @@ If you want to make conduits from a block from your mod (or any other), it is as
 
 ## Enabling the lightning mechanics
 1- Create the upgraded chestplate item
+
 2- Add it to the "copperoverhaul:lightning_armor" tag. Copper Overhaul will handle the hard part for you.
+
 3- Define a number NBT tag named "maxEnergy" which will define the max energy stored in the armor (in kW)
+
 4- (Optional) Add Copper Overhaul as a dependency in your mods.toml
 
 
