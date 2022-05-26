@@ -16,20 +16,34 @@ If you want to make conduits from a block from your mod (or any other), it is as
 
 # Integrating armor mechanics
 
+## Creating the texture
+* If you want to create a texture for your item quickly, you can use the Photoshop template [included in this repository](https://github.com/ACovTeam/CopperOverhaulWiki/blob/main/DEV%20Chestplate%20Template.psd).
+
+Note that this template is designed for vanilla-like textures. You might need to edit it if you use a different style.
 
 ## Enabling the lightning mechanics
-1- Create the upgraded chestplate item
+### Creating the upgraded chestplate item
+* Make a new armorset with only a chestplate.
 
-2- Add it to the "copperoverhaul:lightning_armor" tag. Copper Overhaul will handle the hard part for you.
+### Enabling the mechanics
+* Add it to the "copperoverhaul:lightning_armor" tag. Copper Overhaul will handle the hard part for you.
 
-3- Define a number NBT tag named "maxEnergy" which will define the max energy stored in the armor (in kW)
+### Defining the maximum energy.
+*  Define a number NBT tag (double) named "maxEnergy" which will define the max energy stored in the armor (in kW).
 
-4- (Optional) Add Copper Overhaul as a dependency in your mods.toml
+It is recommended to use a gamerule or a configurable variable for this value, so players/server admins may customize it if they want to.
+
+### Adding Copper Overhaul as a dependency (Optional)
+* Optionally you can add Copper Overhaul as a dependency to avoid confusion. For that you would need to edit your mods.toml file and add Copper Overhaul as dependency.
+
+In case you are using MCreator to make the addon, you can use the "External APIs" option.
 
 
-## Making the energy visible in item lore
-The energy values are handled via NBT tags. You can add them into your UpgradedArmorItem.java file inside the chestplate class.
+## Making the energy values visible in item lore
+* The energy values are handled via NBT tags. You can add them into your UpgradedArmorItem.java file inside the chestplate class.
 
 <img width="1069" alt="Java Code" src="https://user-images.githubusercontent.com/98945196/170253485-95805aa4-592f-4e7e-89e6-2c042c5df393.png">
+
+If you are using MCreator you will need to lock the code of the armorset and replace the pregenerated code with this one.
 
 
