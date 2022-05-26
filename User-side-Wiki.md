@@ -78,23 +78,35 @@ Level 3: 10 / 60kW
 
 
 # Gamerules
-## magneticVelocity
+## Magnetism
+### magneticVelocity
 
 * Number. Defines the multiplier for the velocity of magnetic traveling, default 1.0
-## defaultNetheriteMaxEnergy
+## Electric Armor
+### defaultNetheriteMaxEnergy
 * Number. Defines the maximum energy that a Netherite-Copper armor piece can hold in kW, default 500.0
 
 This is applied the first time the armor is equipped, if you change the gamerule the maximum will stay the same for old pieces, but will change for the new ones.
-## lightningChargeValue
+### defaultIronMaxEnergy
+* Number. Defines the maximum energy that a Iron-Copper armor piece can hold in kW, default 350.0
+
+This is applied the first time the armor is equipped, if you change the gamerule the maximum will stay the same for old pieces, but will change for the new ones.
+### defaultGoldMaxEnergy
+* Number. Defines the maximum energy that a Gold-Copper armor piece can hold in kW, default 600.0
+
+This is applied the first time the armor is equipped, if you change the gamerule the maximum will stay the same for old pieces, but will change for the new ones.
+
+## Enchantments
+### lightningChargeValue
 * Number. Defines the energy that a lightning bolt has in kW. Default 250.0
 
-## stormbreakerEnergyCost
+### stormbreakerEnergyCost
 * Number. Defines the energy cost (kW) of the Stormbreaker enchantment's ability: Summon Lightning. Default 300.0
 
-## stormbreakerStormCostOne
+### stormbreakerStormCostOne
 * Number. Defines the energy cost (kW) of the Stormbreaker enchantment's ability: Summon Storm at level 1. Default 150.0
 
-## stormbreakerStormCostTwo
+### stormbreakerStormCostTwo
 * Number. Defines the energy cost (kW) of the Stormbreaker enchantment's ability: Summon Storm at level 2. Default 75.0
 
 # Advancements
