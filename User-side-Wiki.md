@@ -36,7 +36,7 @@ Nugget for copper ingots. Used in the wrench crafting recipe.
 ## Copper Wrench
 Implemented
 
-This item allows you to rotate blocks by right-clicking them with the wrench.
+This tool allows you to rotate blocks by right-clicking them with the wrench.
 
 ## Oxidizer
 Not implemented yet
