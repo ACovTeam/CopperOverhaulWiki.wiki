@@ -4,32 +4,57 @@
 In this wiki you will find everything you need to know to use this mod.
 # Blocks
 ## Coppered Lodestone
-Implemented
+The Coppered Lodestone is a lodestone upgrade that allows to magnetize entities that are wearing metallic armor, or have the "Magnetic Body" potion. Magnetized entities can travel through vertical 1x1 copper conduits, performing as an elevator.
+
 ## Copper Observer
 Not implemented yet
+
+The Copper Observer triggers a redstone signal when detecting a magnetized entity passing by one of its sides.
+
 ## Copper Button
 Implemented
+
+At the moment the copper button works normally as any other button would.
+
 ## Copper Pressure Plate
-Not implemented yet
+Implemented
+
+Heavy-weighted pressure plate
+
 ## Copper Door
-Not implemented yet
+Implemented
+
+The Copper Door can't be opened by hand, it needs redstone signal. Unlike Iron doors, you can't see through them, so copper doors are a more private alternative to iron doors. They work as a magnetic conductor.
 
 
 # Items/Tools
 ## Copper Nugget
-Not implemented yet
+Implemented
+
+Nugget for copper ingots. Used in the wrench crafting recipe.
+
 ## Copper Wrench
 Implemented
+
+This item allows you to rotate blocks by right-clicking them with the wrench.
+
 ## Oxidizer
 Not implemented yet
 
+This item allows you to oxidize your non-waxed copper blocks.
+
 # Magnetism Mechanics
 ## How magnetization works
+TBA
 ## Magnetized (Status)
+TBA
 ## Magnetic Body (Status)
+TBA
 ### Using the Coppered Lodestone
+TBA
 
 # Electric Armor
+Electric Armor (or Lightning Armor) is a new upgrade to conventional metallic armors, allowing to store energy from lightning bolts, to reuse them later using the new enchantments.
 ## Netherite-Copper Chestplate
 
 # Enchantments
