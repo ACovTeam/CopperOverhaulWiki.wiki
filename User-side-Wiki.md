@@ -71,7 +71,9 @@ If the target has diamond or leather armor equipped, the sparkles will not deal 
 
 Damage/Consumption:
 Level 1: 4 / 25kW
+
 Level 2: 8 / 45kW
+
 Level 3: 10 / 60kW
 
 
@@ -83,6 +85,17 @@ Level 3: 10 / 60kW
 * Number. Defines the maximum energy that a Netherite-Copper armor piece can hold in kW, default 500.0
 
 This is applied the first time the armor is equipped, if you change the gamerule the maximum will stay the same for old pieces, but will change for the new ones.
+## lightningChargeValue
+* Number. Defines the energy that a lightning bolt has in kW. Default 250.0
+
+## stormbreakerEnergyCost
+* Number. Defines the energy cost (kW) of the Stormbreaker enchantment's ability: Summon Lightning. Default 300.0
+
+## stormbreakerStormCostOne
+* Number. Defines the energy cost (kW) of the Stormbreaker enchantment's ability: Summon Storm at level 1. Default 150.0
+
+## stormbreakerStormCostTwo
+* Number. Defines the energy cost (kW) of the Stormbreaker enchantment's ability: Summon Storm at level 2. Default 75.0
 
 # Advancements
 
