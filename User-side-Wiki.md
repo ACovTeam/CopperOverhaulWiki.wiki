@@ -56,6 +56,13 @@ TBA
 # Electric Armor
 Electric Armor (or Lightning Armor) is a new upgrade to conventional metallic armors, allowing to store energy from lightning bolts, to reuse them later using the new enchantments.
 ## Netherite-Copper Chestplate
+Allows up to 500kW of energy storage by default. Has almost identical durability as normal netherite, less protection and lower enchantability. This is great for end-game if you want to use the new enchantments.
+
+## Gold-Copper CHestplate
+Allows up to 600kW of energy storage by default, due to gold being highly conductive. Has more durability than normal gold, same protection and high enchantability. It is a good option if you want to use high power abilities with lucky enchants, plus benefiting from the extra durability compared to normal gold.
+
+## Iron-Copper Chestplate
+Allows up to 350kW of energy storage by default. Has almost identical durability as normal iron, same protection and same enchantability. This is good for early/mid game if you don't really care about using high-power enchants.
 
 # Enchantments
 Copper Overhaul includes two enchantments at the moment. These are meant to be used alongside with Lightning Armor, and both are for weapons.
@@ -65,7 +72,7 @@ Stormbreaker is an axe enchantment that can only be enchanted in Iron, Gold or N
 Stormbreaker can be found in two different levels. At level 1, summoning the storm will cost 150kW, but at level 2 it only costs 75kW.
 
 ## Sparkling
-Sparkling is an enchantment that can be enchanted into any weapon. Depending on the level, it will have a chance to electorcute your target on hit, applying a small damage that scales with level and consumin 20kW of energy at level 1.
+Sparkling is an enchantment that can be enchanted into any weapon. Depending on the level, it will have a chance to electorcute your target on hit, applying a small damage that scales with level and consuming 20kW of energy at level 1.
 
 If the target has diamond or leather armor equipped, the sparkles will not deal any damage, because those armors aren't conductive.
 
