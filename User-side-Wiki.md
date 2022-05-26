@@ -77,11 +77,11 @@ Sparkling is an enchantment that can be enchanted into any weapon. Depending on 
 If the target has diamond or leather armor equipped, the sparkles will not deal any damage, because those armors aren't conductive.
 
 Damage/Consumption:
-Level 1: 4 / 25kW
+* Level 1: 4 / 25kW
 
-Level 2: 8 / 45kW
+* Level 2: 8 / 45kW
 
-Level 3: 10 / 60kW
+* Level 3: 10 / 60kW
 
 
 # Gamerules
