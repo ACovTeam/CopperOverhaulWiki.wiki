@@ -1,4 +1,4 @@
-In this wiki you will find simple guides to make your own mods compatible with Copper Overhaul.
+In this wiki you will find simple guides to make your own mods compatible with Copper Overhaul, or if you want to, make an addon for it.
 
 
 
