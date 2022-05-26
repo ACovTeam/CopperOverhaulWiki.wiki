@@ -58,7 +58,7 @@ Electric Armor (or Lightning Armor) is a new upgrade to conventional metallic ar
 ## Netherite-Copper Chestplate
 Allows up to 500kW of energy storage by default. Has almost identical durability as normal netherite, less protection and lower enchantability. This is great for end-game if you want to use the new enchantments.
 
-## Gold-Copper CHestplate
+## Gold-Copper Chestplate
 Allows up to 600kW of energy storage by default, due to gold being highly conductive. Has more durability than normal gold, same protection and high enchantability. It is a good option if you want to use high power abilities with lucky enchants, plus benefiting from the extra durability compared to normal gold.
 
 ## Iron-Copper Chestplate
@@ -67,9 +67,9 @@ Allows up to 350kW of energy storage by default. Has almost identical durability
 # Enchantments
 Copper Overhaul includes two enchantments at the moment. These are meant to be used alongside with Lightning Armor, and both are for weapons.
 ## Stormbreaker
-Stormbreaker is an axe enchantment that can only be enchanted in Iron, Gold or Netherite. With Stormbreaker, you can summon a storm using 150kW of energy, by swinging the enchanted axe to the sky. If there's already a storm, you can summon a lightning bolt using 300kW of energy. With this you can also share energy with friends, as a lightning bolt = 250kW of energy.
+Stormbreaker is an axe enchantment that can only be enchanted in Iron, Gold or Netherite. With Stormbreaker, you can summon a storm using 150kW of energy, by looking up to the sky and pressing the ability key (Default: G). If there's already a storm, you can summon a lightning bolt using 300kW of energy, using the same key. With this you can also share energy with friends, as a lightning bolt = 250kW of energy by default.
 
-Stormbreaker can be found in two different levels. At level 1, summoning the storm will cost 150kW, but at level 2 it only costs 75kW.
+* Stormbreaker can be found in two different levels. At level 1, summoning the storm will cost 150kW, but at level 2 it only costs 75kW. Though these values are customizable using gamerules.
 
 ## Sparkling
 Sparkling is an enchantment that can be enchanted into any weapon. Depending on the level, it will have a chance to electorcute your target on hit, applying a small damage that scales with level and consuming 20kW of energy at level 1.
