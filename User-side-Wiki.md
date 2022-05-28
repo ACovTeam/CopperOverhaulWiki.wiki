@@ -1,7 +1,9 @@
 ![](https://cdn.discordapp.com/attachments/977751810922131456/977751991403040778/cfimg_text.png)
 
-**Welcome to the Copper Overhaul official Wiki!**
+**Welcome to the Copper Overhaul User-side Wiki!**
 In this wiki you will find everything you need to know to use this mod.
+
+Note that this wiki is still being worked on.
 # Blocks
 ## Coppered Lodestone
 The Coppered Lodestone is a lodestone upgrade that allows to magnetize entities that are wearing metallic armor, or have the "Magnetic Body" potion. Magnetized entities can travel through vertical 1x1 copper conduits, performing as an elevator.
