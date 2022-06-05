@@ -49,6 +49,14 @@ This tool allows you to rotate blocks by right-clicking them with the wrench.
 ## Copper Clock
 This item allows you to oxidize your non-waxed copper blocks. This item is found rarely in shipwrecks and has 64 uses until it breaks.
 
+## Copper Lock
+This item allows you to lock any container (Chests, shulker boxes) with an unique key.
+
+To lock a chest/shulker/container, you must Shift Right-Click with the copper lock at the desired block. After that a menu will pop up asking you for an unique "keycode". This keycode is like a password, but it will never be prompted, it is an unique identifier for the key that needs to match with the lock located at the chest.
+
+## Copper Key
+This item is generated after locking a chest/shulker/container.
+
 
 # Magnetism Mechanics
 ## How magnetization works
