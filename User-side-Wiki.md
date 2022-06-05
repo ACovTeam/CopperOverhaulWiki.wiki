@@ -7,47 +7,46 @@ Note that this wiki is still being worked on.
 # Blocks
 ## Coppered Lodestone
 The Coppered Lodestone is a lodestone upgrade that allows to magnetize entities that are wearing metallic armor, or have the "Magnetic Body" potion. Magnetized entities can travel through vertical 1x1 copper conduits, performing as an elevator.
+
 ![](https://cdn.discordapp.com/attachments/977751810922131456/982818793850032178/copperedlodestone.png)
 
-## Copper Observer
-Not implemented yet
+## Copper Walls
+A copper wall variation.
 
-The Copper Observer triggers a redstone signal when detecting a magnetized entity passing by one of its sides.
+![](https://cdn.discordapp.com/attachments/977751810922131456/982818813986877500/wall.png)
+
+## Vertical Cut Copper Walls
+A vertical cut copper wall variation.
+
+![](https://cdn.discordapp.com/attachments/977751810922131456/982818813735211038/verticalcutwall.png)
 
 ## Copper Button
 Implemented
 
-https://cdn.discordapp.com/attachments/977751810922131456/982818793380253696/button.png
-
+![](https://cdn.discordapp.com/attachments/977751810922131456/982818793380253696/button.png)
 
 ## Copper Pressure Plate
-Implemented
-
 Heavy-weighted pressure plate
+
 ![](https://cdn.discordapp.com/attachments/977751810922131456/982818792235229184/pressureplate.png)
 
 ## Copper Door
-Implemented
-
 The copper door acts just like an iron door, but with a better design.
+
 ![](https://cdn.discordapp.com/attachments/977751810922131456/982818794110070864/coppperdoor.png)
 
 # Items/Tools
 ## Copper Nugget
-Implemented
-
 Nugget for copper ingots.
+
 ![](https://cdn.discordapp.com/attachments/977751810922131456/982818792004526161/nugget.png)
 
 ## Copper Wrench
-Implemented
-
 This tool allows you to rotate blocks by right-clicking them with the wrench.
+
 ![](https://cdn.discordapp.com/attachments/977751810922131456/982818814322442320/wrench.png)
 
 ## Copper Clock
-Implemented
-
 This item allows you to oxidize your non-waxed copper blocks. This item is found rarely in shipwrecks and has 64 uses until it breaks.
 
 
