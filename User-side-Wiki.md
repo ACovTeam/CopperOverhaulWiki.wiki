@@ -7,6 +7,7 @@ Note that this wiki is still being worked on.
 # Blocks
 ## Coppered Lodestone
 The Coppered Lodestone is a lodestone upgrade that allows to magnetize entities that are wearing metallic armor, or have the "Magnetic Body" potion. Magnetized entities can travel through vertical 1x1 copper conduits, performing as an elevator.
+![](https://cdn.discordapp.com/attachments/977751810922131456/982818793850032178/copperedlodestone.png)
 
 ## Copper Observer
 Not implemented yet
@@ -16,34 +17,39 @@ The Copper Observer triggers a redstone signal when detecting a magnetized entit
 ## Copper Button
 Implemented
 
-At the moment the copper button works normally as any other button would.
+https://cdn.discordapp.com/attachments/977751810922131456/982818793380253696/button.png
+
 
 ## Copper Pressure Plate
 Implemented
 
 Heavy-weighted pressure plate
+![](https://cdn.discordapp.com/attachments/977751810922131456/982818792235229184/pressureplate.png)
 
 ## Copper Door
 Implemented
 
-The Copper Door can't be opened by hand, it needs redstone signal. Unlike Iron doors, you can't see through them, so copper doors are a more private alternative to iron doors. They work as a magnetic conductor.
-
+The copper door acts just like an iron door, but with a better design.
+![](https://cdn.discordapp.com/attachments/977751810922131456/982818794110070864/coppperdoor.png)
 
 # Items/Tools
 ## Copper Nugget
 Implemented
 
-Nugget for copper ingots. Used in the wrench crafting recipe.
+Nugget for copper ingots.
+![](https://cdn.discordapp.com/attachments/977751810922131456/982818792004526161/nugget.png)
 
 ## Copper Wrench
 Implemented
 
 This tool allows you to rotate blocks by right-clicking them with the wrench.
+![](https://cdn.discordapp.com/attachments/977751810922131456/982818814322442320/wrench.png)
 
-## Oxidizer
-Not implemented yet
+## Copper Clock
+Implemented
 
-This item allows you to oxidize your non-waxed copper blocks.
+This item allows you to oxidize your non-waxed copper blocks. This item is found rarely in shipwrecks and has 64 uses until it breaks.
+
 
 # Magnetism Mechanics
 ## How magnetization works
@@ -56,15 +62,29 @@ TBA
 TBA
 
 # Electric Armor
-Electric Armor (or Lightning/Energy Armor) is a new upgrade to conventional metallic armors, allowing to store energy from lightning bolts, to reuse them later using the new enchantments.
+Electric Armor (or Lightning/Energy Armor) is a new upgrade to conventional metallic armors, allowing to store energy from lightning bolts, to reuse them later using the new enchantments (Stormbreaker and Sparkling).
+
+Energy/Electricity is measured in kW. A lightning bolt has 250kW of power.
+
 ## Netherite-Copper Chestplate
 Allows up to 500kW of energy storage by default. Has almost identical durability as normal netherite, less protection and lower enchantability. This is great for end-game if you want to use the new enchantments.
+
+![](https://cdn.discordapp.com/attachments/977751810922131456/982818793187336192/armor_netherite.png)
 
 ## Gold-Copper Chestplate
 Allows up to 600kW of energy storage by default, due to gold being highly conductive. Has more durability than normal gold, same protection and high enchantability. It is a good option if you want to use high power abilities with lucky enchants, plus benefiting from the extra durability compared to normal gold.
 
+![](https://cdn.discordapp.com/attachments/977751810922131456/982818792671428608/armor_gold.png)
+
 ## Iron-Copper Chestplate
 Allows up to 350kW of energy storage by default. Has almost identical durability as normal iron, same protection and same enchantability. This is good for early/mid game if you don't really care about using high-power enchants.
+
+![](https://cdn.discordapp.com/attachments/977751810922131456/982818792906321940/armor_iron.png)
+
+## Chainmail-Copper Chestplate
+Allows up to 400kW of energy storage by default. Has identical durability as normal iron, same protection and better enchantability.
+
+![](https://cdn.discordapp.com/attachments/977751810922131456/982818792906321940/armor_iron.png)
 
 # Enchantments
 Copper Overhaul includes two enchantments at the moment. These are meant to be used alongside with Lightning Armor, and both are for weapons.
