@@ -55,7 +55,9 @@ This item allows you to lock any container (Chests, shulker boxes) with an uniqu
 To lock a chest/shulker/container, you must Shift Right-Click with the copper lock at the desired block. After that a menu will pop up asking you for an unique "keycode". This keycode is like a password, but it will never be prompted, it is an unique identifier for the key that needs to match with the lock located at the chest.
 
 ## Copper Key
-This item is generated after locking a chest/shulker/container.
+This item is generated after locking a container.
+
+You can Lock/Unlock a container that has a copper lock on it by Shift + Right-Clicking on it.
 
 
 # Magnetism Mechanics
