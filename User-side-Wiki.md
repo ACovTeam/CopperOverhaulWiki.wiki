@@ -1,4 +1,4 @@
-![](https://cdn.discordapp.com/attachments/977751810922131456/977751991403040778/cfimg_text.png)
+![](https://cdn.discordapp.com/attachments/977751810922131456/983427746334117898/cfimg_text.png)
 
 **Welcome to the Copper Overhaul User-side Wiki!**
 In this wiki you will find everything you need to know to use this mod.
