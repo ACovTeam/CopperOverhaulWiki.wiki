@@ -93,7 +93,7 @@ Allows up to 350kW of energy storage by default. Has almost identical durability
 ## Chainmail-Copper Chestplate
 Allows up to 400kW of energy storage by default. Has identical durability as normal iron, same protection and better enchantability.
 
-![](https://cdn.discordapp.com/attachments/977751810922131456/982818792906321940/armor_iron.png)
+![](https://cdn.discordapp.com/attachments/977751810922131456/982818792432336926/armor_chain.png)
 
 # Enchantments
 Copper Overhaul includes two enchantments at the moment. These are meant to be used alongside with Lightning Armor, and both are for weapons.
