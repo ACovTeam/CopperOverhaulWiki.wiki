@@ -62,13 +62,18 @@ You can Lock/Unlock a container that has a copper lock on it by Shift + Right-Cl
 
 # Magnetism Mechanics
 ## How magnetization works
-TBA
+As of v22.06.06r, magnetization works only to travel upwards vertically, performing as an elevator.
+
+You will need to build a copper conduit, with any copper block, as they're all conductive by default.
+
+To travel through the conduit you (or your armor) need to be magnetized, more info below.
+### Using the Coppered Lodestone
+To use the Coppered Lodestone, you only have to give it a redstone signal, it will magnetize all nearby entities that have armor on them (or have a magnetic body) in a 2 chunk radius.
 ## Magnetized (Status)
 TBA
 ## Magnetic Body (Status)
 TBA
-### Using the Coppered Lodestone
-TBA
+
 
 # Electric Armor
 Electric Armor (or Lightning/Energy Armor) is a new upgrade to conventional metallic armors, allowing to store energy from lightning bolts, to reuse them later using the new enchantments (Stormbreaker and Sparkling).
