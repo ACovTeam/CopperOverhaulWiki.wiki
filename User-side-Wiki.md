@@ -70,7 +70,7 @@ To copy a copper key, you first need to craft a generic key (recipe below), and 
 
 # Magnetism Mechanics
 ## How magnetization works
-As of v22.06.06r, magnetization works only to travel upwards vertically, performing as an elevator.
+As of v22.06.10r, magnetization works only to travel upwards vertically, performing as an elevator.
 
 You will need to build a copper conduit, with any copper block, as they're all conductive by default.
 
