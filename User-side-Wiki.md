@@ -49,15 +49,23 @@ This tool allows you to rotate blocks by right-clicking them with the wrench.
 ## Copper Clock
 This item allows you to oxidize your non-waxed copper blocks. This item is found rarely in shipwrecks and has 64 uses until it breaks.
 
+![](https://cdn.discordapp.com/attachments/977751810922131456/984925652660666388/CLOCKPREV.png)
+
 ## Copper Lock
 This item allows you to lock any container (Chests, shulker boxes) with an unique key.
 
 To lock a chest/shulker/container, you must Shift Right-Click with the copper lock at the desired block. After that a menu will pop up asking you for an unique "keycode". This keycode is like a password, but it will never be prompted, it is an unique identifier for the key that needs to match with the lock located at the chest.
 
+![](https://cdn.discordapp.com/attachments/977751810922131456/984925652945895505/lock.png)
+
 ## Copper Key
 This item is generated after locking a container.
 
 You can Lock/Unlock a container that has a copper lock on it by Shift + Right-Clicking on it.
+
+To copy a copper key, you first need to craft a generic key (recipe below), and then shift-right click with the original key in a smithing table. The locksmithing menu will show up, then on the upper slot you need to put the original key, and the generic version below.
+
+![](https://cdn.discordapp.com/attachments/977751810922131456/984925653340147762/Screenshot_1.png)
 
 
 # Magnetism Mechanics
@@ -70,9 +78,11 @@ To travel through the conduit you (or your armor) need to be magnetized, more in
 ### Using the Coppered Lodestone
 To use the Coppered Lodestone, you only have to give it a redstone signal, it will magnetize all nearby entities that have armor on them (or have a magnetic body) in a 2 chunk radius.
 ## Magnetized (Status)
-TBA
+This stauts effect appears when an entity is magnetized. This may be through armor or body. In case the entity does not have a magnetic body, then if they take out their armor, the effect will dissapear, therefore if traveling in a conduit, they'll fall.
 ## Magnetic Body (Status)
-TBA
+This status effect is part of the "Magnetism" potion. You can throw this potion to any entity to make their body magnetic, therefore enabling the usage of the coppered lodestone without the entity needing to have a metallic armor equipped.
+
+This potion is made using a raw iron block in a brewing stand.
 
 
 # Electric Armor
@@ -124,7 +134,9 @@ Damage/Consumption:
 ## Magnetism
 ### magneticVelocity
 
-* Number. Defines the multiplier for the velocity of magnetic traveling, default 1.0
+* Number. Defines the multiplier for the velocity of magnetic traveling, default 1.0.
+
+0.X will reduce the speed. So, for example, if the value is 0.5, the speed will be reduced by 1/2.
 ## Electric Armor
 ### defaultNetheriteMaxEnergy
 * Number. Defines the maximum energy that a Netherite-Copper armor piece can hold in kW, default 500.0
@@ -152,5 +164,4 @@ This is applied the first time the armor is equipped, if you change the gamerule
 ### stormbreakerStormCostTwo
 * Number. Defines the energy cost (kW) of the Stormbreaker enchantment's ability: Summon Storm at level 2. Default 75.0
 
-# Advancements
 
