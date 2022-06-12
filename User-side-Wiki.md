@@ -138,6 +138,10 @@ Damage/Consumption:
 
 0.X will reduce the speed. So, for example, if the value is 0.5, the speed will be reduced by 1/2.
 ## Electric Armor
+
+### electricArmorEnabled
+* Boolean. Default true. If false, electric armor won't work. The pieces will still be able to be crafted, though they'll be useless.
+
 ### defaultNetheriteMaxEnergy
 * Number. Defines the maximum energy that a Netherite-Copper armor piece can hold in kW, default 500.0
 
@@ -164,4 +168,29 @@ This is applied the first time the armor is equipped, if you change the gamerule
 ### stormbreakerStormCostTwo
 * Number. Defines the energy cost (kW) of the Stormbreaker enchantment's ability: Summon Storm at level 2. Default 75.0
 
+### sparklingCost1
+* Number. Defines the energy cost (kW) of each Sparkling enchantment's proc at level 1. Default 25.0
 
+### sparklingCost1
+* Number. Defines the energy cost (kW) of each Sparkling enchantment's proc at level 1. Default 25.0
+
+### sparklingCost2
+* Number. Defines the energy cost (kW) of each Sparkling enchantment's proc at level 2. Default 45.0
+
+### sparklingCost3
+* Number. Defines the energy cost (kW) of each Sparkling enchantment's proc at level 3. Default 60.0
+
+### sparklingDamage1
+* Number. Defines the damage dealt by each Sparkling proc at level 1. Default 4
+
+### sparklingDamage2
+* Number. Defines the damage dealt by each Sparkling proc at level 2. Default 8
+
+### sparklingDamage3
+* Number. Defines the damage dealt by each Sparkling proc at level 3. Default 10
+
+## Locking System
+### allowLockingOnlyIfOwner
+* Boolean. Default true. Defines if players should only be able to lock containers that were played by themselves.
+### allowOPLockBypass
+* Boolean. Default false. Defines if server operators may be able to destroy locked blocks that aren't from their ownership.
