@@ -1,9 +1,9 @@
 # Browse
 
 ## English
-[🇬🇧] User Wiki
+[🇬🇧] [User Wiki](https://github.com/ACovTeam/CopperOverhaulWiki/wiki/English-(User-wiki))
 
-[🇬🇧] Dev Wiki
+[🇬🇧] [Dev Wiki](https://github.com/ACovTeam/CopperOverhaulWiki/wiki/English-(Dev-wiki))
 
 ## Spanish
 [🇪🇸] Wiki para usuarios
