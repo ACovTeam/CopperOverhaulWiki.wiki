@@ -68,7 +68,7 @@ To copy a copper key, you first need to craft a generic key (recipe below), and 
 ![](https://cdn.discordapp.com/attachments/977751810922131456/984925653340147762/Screenshot_1.png)
 
 ## Master Key
-The Master Key is an item added in v22.06.12, which is able to open any locked container while the player has the permission (Byh default OP is needed)
+The Master Key is an item added in v22.06.12, which is able to open any locked container while the player has the permission (By default OP is needed)
 
 This item is an admin focused item used for moderation, so it isn't even available in the creative tab. The only way to get it is through using "/give @s copperoverhaul:master_key"
 
@@ -197,3 +197,7 @@ This is applied the first time the armor is equipped, if you change the gamerule
 * Boolean. Default true. Defines if players should only be able to lock containers that were played by themselves.
 ### allowOPLockBypass
 * Boolean. Default false. Defines if server operators may be able to destroy locked blocks that aren't from their ownership.
+### masterKeyPermissionLevel
+* Number. Default 4. Defines the minimum permission level required to lock/unlock a container with a master key.
+
+Learn more about [permission levels here](https://minecraft.fandom.com/wiki/Permission_level), via Minecraft Fandom Wiki.
