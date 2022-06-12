@@ -67,12 +67,18 @@ To copy a copper key, you first need to craft a generic key (recipe below), and 
 
 ![](https://cdn.discordapp.com/attachments/977751810922131456/984925653340147762/Screenshot_1.png)
 
+## Master Key
+The Master Key is an item added in v22.06.12, which is able to open any locked container while the player has the permission (Byh default OP is needed)
+
+This item is an admin focused item used for moderation, so it isn't even available in the creative tab. The only way to get it is through using "/give @s copperoverhaul:master_key"
+
+You will also need permission to use it, which is defined by the "masterKeyPermissionLevel" gamerule, more info below.
 
 # Magnetism Mechanics
 ## How magnetization works
-As of v22.06.10r, magnetization works only to travel upwards vertically, performing as an elevator.
+As of the latest version, magnetization works only to travel upwards vertically, performing as an elevator.
 
-You will need to build a copper conduit, with any copper block, as they're all conductive by default.
+You will need to build a 3x3 copper conduit, with any copper block, as they're all conductive by default.
 
 To travel through the conduit you (or your armor) need to be magnetized, more info below.
 ### Using the Coppered Lodestone
