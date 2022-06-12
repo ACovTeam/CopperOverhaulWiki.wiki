@@ -3,15 +3,18 @@ In this wiki you will find simple guides to make your own mods compatible with C
 
 
 # How to make an armor set of your mod conductive
-Making an armor set conductive so players can get magnetized while using it is really easy. All you have to do is tag every armor piece with the "forge:metallic" tag.
+* Making an armor set conductive so players can get magnetized while using it is really easy. All you have to do is tag every armor piece with the "forge:metallic" tag.
 
 
 
 
 # How to make a block conductive
-If you want to make conduits from a block from your mod (or any other), it is as simple as the armor. The only difference is that you have to tag the block(s) with the "forge:conductor" tag.
+* If you want to make conduits from a block from your mod (or any other), it is as simple as the armor. The only difference is that you have to tag the block(s) with the "forge:conductor" tag.
 
+# Making your blocks lockable
+* This is experimental, and **only** blocks that have entity blocks enabled (ex. Chests, shulkers, any container) should be added to avoid bugs. Copper Locks use 2 layers of protection, the first one is via the mod, which cancels all interaction with the player, and the second one is the vanilla "Lock" tag, which makes the inheritation process easier. So only blocks that are compatible with the vanilla lock tag will work as they should. Though **most** blocks shouldn't have issues.
 
+To make them lockable, you just simply have to add them to the tag "copperoverhaul:lockable". This may be done through a mod or a datapack.
 
 
 # Integrating armor mechanics
