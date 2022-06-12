@@ -171,9 +171,6 @@ This is applied the first time the armor is equipped, if you change the gamerule
 ### sparklingCost1
 * Number. Defines the energy cost (kW) of each Sparkling enchantment's proc at level 1. Default 25.0
 
-### sparklingCost1
-* Number. Defines the energy cost (kW) of each Sparkling enchantment's proc at level 1. Default 25.0
-
 ### sparklingCost2
 * Number. Defines the energy cost (kW) of each Sparkling enchantment's proc at level 2. Default 45.0
 
