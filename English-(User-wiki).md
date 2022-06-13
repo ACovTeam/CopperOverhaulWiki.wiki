@@ -35,6 +35,14 @@ The copper door acts just like an iron door, but with a better design.
 
 ![](https://cdn.discordapp.com/attachments/977751810922131456/982818794110070864/coppperdoor.png)
 
+
+## Locksmithing Table
+The Locksmithing Table is used to copy keys, so you can share them with people you trust.
+
+To use it you need to put the original key at the top slot, and a generic key (See recipe below). Then after copying the key the original will stay but the generic one will turn into a copy.
+
+![](https://cdn.discordapp.com/attachments/977751810922131456/985888133721755728/lstrecipe.png)
+
 # Items/Tools
 ## Copper Nugget
 Nugget for copper ingots.
