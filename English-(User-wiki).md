@@ -35,6 +35,10 @@ The copper door acts just like an iron door, but with a better design.
 
 ![](https://cdn.discordapp.com/attachments/977751810922131456/982818794110070864/coppperdoor.png)
 
+## Copper Chain
+A copper version of the chain. It oxidizes with time and also if there is a lantern hanging from it, the texture will change to match with the chain.
+
+![](https://cdn.discordapp.com/attachments/977751810922131456/984925652446765116/chainnew.png)
 
 ## Locksmithing Table
 The Locksmithing Table is used to copy keys, so you can share them with people you trust.
