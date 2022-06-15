@@ -21,7 +21,7 @@ A vertical cut copper wall variation.
 ![](https://cdn.discordapp.com/attachments/977751810922131456/982818813735211038/verticalcutwall.png)
 
 ## Copper Button
-Implemented
+Just a button, but made of copper.
 
 ![](https://cdn.discordapp.com/attachments/977751810922131456/982818793380253696/button.png)
 
@@ -42,6 +42,13 @@ The Locksmithing Table is used to copy keys, so you can share them with people y
 To use it you need to put the original key at the top slot, and a generic key (See recipe below). Then after copying the key the original will stay but the generic one will turn into a copy.
 
 ![](https://cdn.discordapp.com/attachments/977751810922131456/985889181786067014/lstrecipe.png)
+
+## Copper Wire
+The Copper Wire is a block that allows you to transfer redstone energy upwards without loss, allowing for cheaper circuits.
+
+* You have to place it on top of redstone dust.
+
+![](https://cdn.discordapp.com/attachments/977751810922131456/986464921611030619/aaaaahhwire.png)
 
 # Items/Tools
 ## Copper Nugget
